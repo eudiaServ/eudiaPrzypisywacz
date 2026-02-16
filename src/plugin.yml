@@ -1,0 +1,147 @@
+name: eudiaPrzypisywacz
+version: 1.1.17.1
+api: "1.17.1"
+main: com.eudia.eudiaPrzypisywacz.Main
+commands:
+  lesnik:
+    description: Funkcja Eudia server - to dziala tylko w pokoju lesnika /warp las
+  nagrywam:
+    description: Funkcja Eudia server- to dziala tylko w pokoju youtubera /warp yt
+  wolna:
+    description: Przypisz do dzialki w miescie
+  praca:
+    description: Przedawaj surowce w sklepie i zabijaj zwierzeta - wyplaty za czas gry - warp bank
+  dom:
+    description: Informations Eudia server
+  usun: 
+    description: Czyszczenie dzialek, komenda admina
+  ereload:
+    description: Przeladuj plugin.
+  zmienrange1:
+    description: Dla admina
+  zmienrange2:
+    description: Dla admina funkcja
+  inform:
+    description: Informations Eudia server
+  rezygnuje:
+    description: Rezygnacja z rangi wyzszej.
+  pol:
+    description: Informations Eudia server
+  kit:
+    description: Pisz /dzialka a otrzymasz dzialke na ktorej bedzie skrzynka.
+  pieklo:
+    description: teleport do piekla najnowsza wersja
+  surowce:
+    description: teleport w surowcowz swiat najnowsza wersja
+  kr: 
+    description: Informations Eudia server
+  sb: 
+    description: Informations Eudia server
+  en: 
+    description: Informations Eudia server
+  de: 
+    description: Informations Eudia server
+  warpy: 
+    description: Informations Eudia server
+  rangi: 
+    description: kup sam sobie range
+  skiny: 
+    description: Informations Eudia server
+  ts: 
+    description: Informations Eudia server
+  cuboid: 
+    description: Informations Eudia server
+  dzialki: 
+    description: Informations Eudia server
+  zaklad: 
+    description: Informations Eudia server
+  wychodze: 
+    description: Informations Eudia server
+  dzialka: 
+    description: Informations Eudia server
+  dziolka: 
+    description: Informations Eudia server
+  sklep: 
+    description: Informations Eudia server
+  launcher: 
+    description: Informations Eudia server
+  problem: 
+    description: Informations Eudia server
+  admin:
+    description: Informations Eudia server
+  facebook: 
+    description: Informations Eudia server
+  yt: 
+    description: Informations Eudia server
+  komendy:
+    description: Informations Eudia server
+  regulamin: 
+    description: Informations Eudia server
+  swiaty:
+    description: Informations Eudia server
+  video: 
+    description: Informations Eudia server
+  hosting: 
+    description: Informations Eudia server
+  nowygracz: 
+    description: Informations Eudia server
+  inne: 
+    description: Informations Eudia server
+  tutoriale: 
+    description: Informations Eudia server
+  serwery: 
+    description: Informations Eudia server
+  youtuber: 
+    description: Informations Eudia server
+  rangs: 
+    description: Informations Eudia server
+  myskin: 
+    description: Informations Eudia server
+  plot: 
+    description: Informations Eudia server
+  shop:
+    description: Informations Eudia server
+  problems: 
+    description: Informations Eudia server
+  bestcommands: 
+    description: Informations Eudia server
+  rules: 
+    description: Informations Eudia server
+  worlds: 
+    description: Informations Eudia server
+  hostings: 
+    description: Informations Eudia server
+  newplayer:
+    description: Informations Eudia server
+  other: 
+    description: Informations Eudia server
+  tutorials: 
+    description: Informations Eudia server
+  servers: 
+    description: Informations Eudia server
+  rang: 
+    description: Informations Eudia server
+  meineskin: 
+    description: Informations Eudia server
+  grundstueck:
+    description: Informations Eudia server
+  laden: 
+    description: Informations Eudia server
+  probleme: 
+    description: Informations Eudia server
+  befehlen: 
+    description: Informations Eudia server
+  regel: 
+    description: Informations Eudia server
+  welten: 
+    description: Informations Eudia server
+  woisthosting:
+    description: Informations Eudia server
+  neuerspieler:
+    description: Informations Eudia server
+  andere: 
+    description: Informations Eudia server
+  tutorialtrick: 
+    description: Informations Eudia server
+  serwers: 
+    description: Informations Eudia server 
